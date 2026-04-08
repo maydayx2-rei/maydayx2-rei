@@ -1,11 +1,9 @@
 ## 👋 Hello, I'm maydayx2-rei!
+**Computer Science Student | Former QA** <br>
+컴퓨터공학 전공 | QA 경험을 바탕으로 안정적인 소프트웨어를 만드는 개발자를 지향합니다.
 
-**Computer Science Student | Former QA**
-<br>
-<sub> 컴퓨터공학 전공 | QA 경험을 바탕으로 안정적인 소프트웨어를 만드는 개발자를 지향합니다. </sub>
-
-<sub>💡 QA mindset developer who enjoys designing reliable systems <br>
-Interested in System Design, Game Programming, and Clean Architecture </sub>
+💡 QA mindset developer who enjoys designing reliable systems <br>
+Interested in System Design, Game Programming, and Clean Architecture
 
 <br></br>
 ## 🧑‍💻 Tech Stack & Inventory 기술 스택
@@ -59,7 +57,7 @@ Interested in System Design, Game Programming, and Clean Architecture </sub>
 --->
 
 <br></br>
-## 📫 Contact & Support
+## 📫 Contact & Support 연락 및 지원
 <a href="mailto:mayday.rei95@gmail.com">
   <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white">
 </a>
