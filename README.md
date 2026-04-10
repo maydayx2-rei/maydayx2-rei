@@ -1,9 +1,11 @@
 ## 👋 Hello, I'm maydayx2-rei!
 **Computer Science Student | Former QA** <br>
-컴퓨터공학 전공 | QA 경험을 바탕으로 안정적인 소프트웨어를 만드는 개발자를 지향합니다.
+🎮 Game developer with a QA mindset, pursuing Clean Architecture & System Design to build systems that last.
 
-💡 QA mindset developer who enjoys designing reliable systems <br>
-Interested in System Design, Game Programming, and Clean Architecture
+컴퓨터공학 전공 | 전직 QA <br>
+게임 개발과 QA 경험을 바탕으로 클린 아키텍처와 올바른 시스템 설계를 추구하는 개발자 입니다.
+
+AI 상생 생존형 개발자 🤖
 
 <br></br>
 ## 🧑‍💻 Tech Stack & Inventory 기술 스택
