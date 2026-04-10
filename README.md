@@ -42,7 +42,6 @@ AI 상생 생존형 개발자 🤖
 
 **🤖 AI & Productivity 인공지능 및 생산성**
 <p>
-  <img src="https://img.shields.io/badge/ChatGPT-74aa9c?style=for-the-badge&logo=openai&logoColor=white">
   <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white">
   <br>
   <img src="https://img.shields.io/badge/Jira-0A0FFF?style=for-the-badge&logo=jira&logoColor=white">
